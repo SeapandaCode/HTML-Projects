@@ -3,15 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
     <title>Barad-dûr Seven Eleven</title>
-    <style>
-      body {
-        text-align: center;
-      }
-      ul {
-        display: inline-block;
-      }
-    </style>
   </head>
   <body>
     <header>
@@ -39,7 +32,13 @@
           alt="Orc Restaurant Server"
           style="width: 300px"
         />
-        <h3>Our Delicious Offerings</h3>
+        <h2>The Domination Special</h2>
+        <article>
+          <h3>The One (Onion) Ring - <i>19 Gold 99 Silver</i></h3>
+          <p>A special dish that will <i>dominate</i> your taste buds</p>
+        </article>
+        <br />
+        <h2>Our Delicious Offerings</h2>
         <p>
           Experience the taste of Mordor with our specially crafted dishes, made
           from the finest ingredients of Middle-earth.
@@ -83,22 +82,82 @@
     <section id="order-form">
       <h2>Place Your Order</h2>
       <form>
-        Mordor Fries:
-        <input type="number" name="mordor-fries" min="0" value="0" /><br />
-        Gollum's Delight Salad:
-        <input type="number" name="gollum-salad" min="0" value="0" /><br />
-        Dark Lord's Soda:
-        <input type="number" name="dark-lords-soda" min="0" value="0" /><br />
-        Ringwraith Ribs:
-        <input type="number" name="ringwraith-ribs" min="0" value="0" /><br />
-        Balrog's Fiery Wings:
-        <input type="number" name="balrog-wings" min="0" value="0" /><br />
-        <input type="radio" name="sides" value="none" checked /> No Sides<br />
-        <input type="radio" name="sides" value="mordor-fries" /> Mordor Fries<br />
-        <input type="radio" name="sides" value="gollum-salad" /> Gollum's
-        Delight Salad<br />
-        <input type="radio" name="sides" value="balrog-flames" /> Balrog's
-        Flames<br />
+        <h3>Main Dishes</h3>
+        <label>
+          The One (Onion) Ring:
+          <input
+            type="number"
+            name="one-ring"
+            min="0"
+            max="1"
+            value="0" /></label
+        ><br />
+        <label>
+          Mordor Fries:
+          <input type="number" name="mordor-fries" min="0" value="0" /></label
+        ><br />
+        <label>
+          Gollum's Delight Salad:
+          <input type="number" name="gollum-salad" min="0" value="0" /></label
+        ><br />
+        <label>
+          Dark Lord's Soda:
+          <input
+            type="number"
+            name="dark-lords-soda"
+            min="0"
+            value="0" /></label
+        ><br />
+        <label>
+          Ringwraith Ribs:
+          <input
+            type="number"
+            name="ringwraith-ribs"
+            min="0"
+            value="0" /></label
+        ><br />
+        <label>
+          Balrog's Fiery Wings:
+          <input type="number" name="balrog-wings" min="0" value="0" /></label
+        ><br />
+        <h3>Sides (Choose One)</h3>
+        <label class="radio-options">
+          <input
+            class="form-control"
+            type="radio"
+            name="sides"
+            value="none"
+            checked
+          />
+          No Sides</label
+        ><br />
+        <label class="radio-options">
+          <input
+            class="form-control"
+            type="radio"
+            name="sides"
+            value="mordor-fries"
+          />
+          Mordor Fries</label
+        ><br />
+        <label class="radio-options">
+          <input
+            class="form-control"
+            type="radio"
+            name="sides"
+            value="gollum-salad"
+          />
+          Gollum's Delight Salad</label
+        ><br />
+        <label class="radio-options">
+          <input
+            class="form-control"
+            type="radio"
+            name="sides"
+            value="balrog-flames"
+          />
+          Balrog's Flames</label
+        ><br />
         <textarea
           rows="8"
           cols="80"
