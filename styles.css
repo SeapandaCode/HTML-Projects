@@ -1,0 +1,132 @@
+:root {
+  --form-control-color: #a63c1a;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(
+    to bottom,
+    #4a4a4a 0%,
+    #4a4a4a 15%,
+    #7e7e7e 25%,
+    #7e7e7e 30%,
+    #2f2f2f 37%,
+    #2f2f2f 40%,
+    #d94f2a 55%,
+    #d94f2a 65%,
+    #a63c1a 75%,
+    #a63c1a 80%,
+    #5c3b2e 90%,
+    #5c3b2e 100%
+  );
+  text-align: center;
+}
+
+input {
+  background-color: transparent;
+  border: solid transparent;
+  text-align: center;
+}
+
+textarea::placeholder {
+  color: black;
+}
+
+input[type="number"] {
+  width: 50px;
+  margin: auto -15px;
+}
+
+#order-form label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 250px;
+  margin: -5px auto;
+}
+
+ul {
+  display: inline-block;
+}
+
+.radio-options {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2.5em;
+  text-align: left;
+  white-space: nowrap;
+  overflow: visible;
+  flex-shrink: 0;
+}
+
+.radio-options input[type="radio"] {
+  display: inline-block;
+  margin: 0 0px;
+  background-color: transparent;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+textarea {
+  background-color: transparent;
+  border: black solid 2px;
+}
+
+input[type="radio"] {
+  appearance: none;
+  background-color: #fff;
+  margin: 0;
+  font: inherit;
+  color: currentColor;
+  width: 1.15em;
+  height: 1.15em;
+  border: 0.15em solid currentColor;
+  border-radius: 50%;
+  transform: translateY(-0.075em);
+  display: grid;
+  place-content: center;
+}
+
+input[type="radio"]::before {
+  content: "";
+  width: 0.65em;
+  height: 0.65em;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: 120ms transform ease-in-out;
+  box-shadow: insert 1em 1em var(--form-control-color);
+}
+
+input[type="radio"]:checked {
+  transform: scale(1);
+  background-color: var(--form-control-color);
+}
+
+input[type="radio"]:focus {
+  outline: max(2px, 0.15em) solid currentColor;
+  outline-offset: max(2px, 0.15em);
+}
+
+.form-control {
+  font-family: system-ui, sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+  line-height: 1.1;
+  display: grid;
+  grid-template-columns: 1em auto;
+  gap: 0.5em;
+}
+
+.form-control:focus-within {
+  color: var(--form-control-color);
+}
